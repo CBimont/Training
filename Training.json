@@ -52,6 +52,96 @@
    }]
   },
   {
+   "object": "Field",
+   "label": "Fields",
+   "icon": "img/system/field",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Field",
+    "userkey": "trnSupCode",
+    "item": {
+     "fld_name": "trnSupCode",
+     "fld_dbname": "trn_sup_code",
+     "fld_visible": "3",
+     "fld_updatable": [
+      "3",
+      "2"
+     ],
+     "fld_required": true,
+     "fld_fonctid": true,
+     "fld_research": "1",
+     "fld_researchreq": "0",
+     "fld_sort": "C",
+     "fld_more": false,
+     "fld_listmore": false,
+     "fld_listsum": null,
+     "fld_exportable": true,
+     "fld_tray": null,
+     "fld_type": "3",
+     "fld_type_id__flt_code": null,
+     "fld_list_id__lov_name": null,
+     "fld_copy": true,
+     "fld_size": 100,
+     "fld_minsize": null,
+     "fld_precision": null,
+     "fld_fromdate_id__fld_name": null,
+     "fld_dfault": null,
+     "fld_indexable": false,
+     "fld_autocomp": "0",
+     "fld_groupby": false,
+     "fld_updall": true,
+     "fld_case": null,
+     "fld_righttoleft": false,
+     "fld_rendering": null,
+     "fld_speech": null,
+     "fld_calc": null,
+     "fld_objlist": null,
+     "fld_comment": null,
+     "fld_classification": null,
+     "fld_anon": null,
+     "row_module_id__mdl_name": "Training",
+     "fld_incrementsyntax": null
+    }
+   }]
+  },
+  {
+   "object": "Template",
+   "label": "Templates",
+   "icon": "img/system/template",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Template",
+    "userkey": "TrnSupplier",
+    "item": {
+     "tpl_name": "TrnSupplier",
+     "tpl_ui": "<div class=\"area\" data-area=\"1\"><\/div>",
+     "tpl_min": null,
+     "tpl_image": null,
+     "tpl_grid": null,
+     "tpl_context": null,
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "ObjectFieldArea",
+   "label": "Fields areas",
+   "icon": "img/system/field_area",
+   "field": "row_module_id",
+   "list": [{
+    "object": "ObjectFieldArea",
+    "userkey": "TrnSupplier-1",
+    "item": {
+     "ofa_name": "TrnSupplier-1",
+     "ofa_position": 1,
+     "ofa_title": true,
+     "ofa_ui": "<div class=\"field\" data-field=\"trnSupCode\"><\/div>",
+     "ofa_icon": "star",
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
    "object": "Domain",
    "label": "Domains",
    "icon": "img/system/domain",
@@ -66,8 +156,217 @@
      "obd_view_id__viw_name": null,
      "obd_nohome": true,
      "obd_icon": null,
-     "obd_order": null,
+     "obd_order": 1000,
      "obd_domain_id__obd_name": null,
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "ObjectInternal",
+   "label": "Business objects",
+   "icon": "img/system/business_object",
+   "field": "row_module_id",
+   "list": [{
+    "object": "ObjectInternal",
+    "userkey": "TrnSupplier",
+    "item": {
+     "obo_name": "TrnSupplier",
+     "obo_dbtable": "trn_supplier",
+     "obo_role": "OBJ",
+     "obo_class": null,
+     "obo_script_id": null,
+     "obo_usets": "1",
+     "obo_nosearch": "1",
+     "obo_comment": null,
+     "obo_type": "O",
+     "obo_searchspec": null,
+     "obo_exportorder": null,
+     "obo_distinct": false,
+     "obo_indexable": false,
+     "obo_groupby": false,
+     "obo_dfltref": null,
+     "obo_template_id__tpl_name": "TrnSupplier",
+     "obo_tpl_list_id__tpl_name": null,
+     "obo_copy": true,
+     "obo_export": ["1"],
+     "obo_pagine": true,
+     "obo_srh_predef": ["1"],
+     "obo_selrow": true,
+     "obo_updall": true,
+     "obo_delall": true,
+     "obo_listsearch": true,
+     "obo_list_edit": [
+      "N",
+      "L",
+      "E"
+     ],
+     "obo_useform": true,
+     "obo_title": null,
+     "obo_icon": null,
+     "obo_refcount": false,
+     "obo_tree": false,
+     "obo_viewmode": "T",
+     "obo_historic": null,
+     "obo_printable": true,
+     "obo_followlink": true,
+     "obo_mergeable": false,
+     "obo_social": ["1"],
+     "obo_rowid_id__fld_name": null,
+     "obo_extend_id__obj_name": null,
+     "row_module_id__mdl_name": "Training",
+     "obo_btn_reload": "P",
+     "obo_btn_prefs": "P",
+     "obo_btn_bookmark": "1",
+     "obo_btn_del": "P",
+     "obo_btn_copy": "P",
+     "obo_btn_export": "P",
+     "obo_btn_listadd": "1",
+     "obo_btn_listedit": "1",
+     "obo_btn_listupsert": "1",
+     "obo_btn_updall": "P",
+     "obo_btn_delall": "P",
+     "obo_btn_merge": "P",
+     "obo_btn_save": true,
+     "obo_btn_saveclose": true,
+     "obo_btn_savenew": true,
+     "obo_btn_savecopy": true,
+     "obo_btn_close": true,
+     "obo_tray": true,
+     "obo_dashboard": [
+      "1",
+      "2"
+     ],
+     "obo_prefix": "sup",
+     "obo_search_ts": null,
+     "obo_minrows": null,
+     "obo_maxrows": null,
+     "obo_sortable": true,
+     "obo_list_areas": null,
+     "obo_minifiable": "M",
+     "obo_minified": false,
+     "obo_permalink": null,
+     "obo_btn_searchform": true,
+     "obo_search_index": null,
+     "obo_search_column": null,
+     "obo_search_dialog": null,
+     "obo_search_docked": null,
+     "obo_tpl_search_id__tpl_name": null,
+     "obo_tpl_search_pos": null
+    }
+   }]
+  },
+  {
+   "object": "ObjectFieldSystem",
+   "label": "Object fields",
+   "icon": "img/system/object_field",
+   "field": "row_module_id",
+   "list": [{
+    "object": "ObjectFieldSystem",
+    "userkey": "TrnSupplier~trnSupCode~10",
+    "item": {
+     "obf_object_id__obo_name": "TrnSupplier",
+     "obf_field_id__fld_name": "trnSupCode",
+     "obf_order": 10,
+     "obf_group_by": null,
+     "obf_dfault_order": 1,
+     "obf_reorder": null,
+     "obf_input": null,
+     "obf_ref_field_id__fld_name": null,
+     "obf_ref_object_id__obo_name": null,
+     "obf_cascad": null,
+     "obf_card": null,
+     "obf_visible": null,
+     "obf_ref_export": true,
+     "obf_copy": null,
+     "obf_ref_order": null,
+     "obf_fld_visible": null,
+     "obf_fld_required": null,
+     "obf_fld_updatable": null,
+     "obf_fld_research": null,
+     "obf_fld_more": null,
+     "obf_fld_listmore": null,
+     "obf_fld_researchreq": null,
+     "obf_fld_dfault": null,
+     "obf_fld_exportable": null,
+     "obf_fld_uk": null,
+     "obf_area_id__ofa_name": "TrnSupplier-1",
+     "row_module_id__mdl_name": "Training",
+     "obf_joined_id__obf_object_id__obo_name": null,
+     "obf_joined_id__obf_field_id__fld_name": null,
+     "obf_joined_id__obf_order": null
+    }
+   }]
+  },
+  {
+   "object": "Function",
+   "label": "Functions",
+   "icon": "img/system/function",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "Function",
+     "userkey": "TRN_SUP_CRUD",
+     "item": {
+      "fct_name": "TRN_SUP_CRUD",
+      "fct_object_id__obo_name": "TrnSupplier",
+      "fct_function": "CMS",
+      "fct_action_id__act_name": null,
+      "fct_view_id__viw_name": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "Function",
+     "userkey": "TRN_SUP_R",
+     "item": {
+      "fct_name": "TRN_SUP_R",
+      "fct_object_id__obo_name": "TrnSupplier",
+      "fct_function": "L",
+      "fct_action_id__act_name": null,
+      "fct_view_id__viw_name": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "Grant",
+   "label": "Grant",
+   "icon": "img/system/grant",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Grant",
+    "userkey": "TRN_SUPERADMIN~TRN_SUP_CRUD~TrnSupplier~",
+    "item": {
+     "grt_group_id__grp_name": "TRN_SUPERADMIN",
+     "grt_function_id__fct_name": "TRN_SUP_CRUD",
+     "grt_function_id__fct_object_id__obo_name": "TrnSupplier",
+     "grt_function_id__fct_action_id__act_name": null,
+     "grt_activ": true,
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "Map",
+   "label": "Main menu",
+   "icon": "img/system/main_menu",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Map",
+    "userkey": "TrnDomain~ObjectInternal(TrnSupplier)~1000",
+    "item": {
+     "map_domain_id__obd_name": "TrnDomain",
+     "map_object": {
+      "object": "ObjectInternal",
+      "label": "Business object",
+      "userkeylabel": "TrnSupplier",
+      "icon": "img/system/business_object",
+      "item": {"obo_name": "TrnSupplier"}
+     },
+     "map_order": 1000,
+     "map_ext": false,
      "row_module_id__mdl_name": "Training"
     }
    }]
@@ -86,6 +385,98 @@
      "row_module_id__mdl_name": "Training"
     }
    }]
+  },
+  {
+   "object": "TranslateField",
+   "label": "Field translation",
+   "icon": "img/system/translation",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnSupCode)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnSupCode",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnSupCode"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Code",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnSupCode)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnSupCode",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnSupCode"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Sup code",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "TranslateFieldArea",
+   "label": "Field area translation",
+   "icon": "img/system/translation",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnSupplier-1)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnSupplier-1",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnSupplier-1"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "TrnSupplier-1",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnSupplier-1)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnSupplier-1",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnSupplier-1"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Supplier -1",
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
   },
   {
    "object": "TranslateDomain",
@@ -123,6 +514,50 @@
       },
       "tsl_lang": "FRA",
       "tsl_value": "Mon Application",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "TranslateObject",
+   "label": "Object translation",
+   "icon": "img/system/translation",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "TranslateObject",
+     "userkey": "ObjectInternal(TrnSupplier)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectInternal",
+       "label": "Business object",
+       "userkeylabel": "TrnSupplier",
+       "icon": "img/system/business_object",
+       "item": {"obo_name": "TrnSupplier"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Supplier",
+      "tsl_plural_value": "Suppliers",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateObject",
+     "userkey": "ObjectInternal(TrnSupplier)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectInternal",
+       "label": "Business object",
+       "userkeylabel": "TrnSupplier",
+       "icon": "img/system/business_object",
+       "item": {"obo_name": "TrnSupplier"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Fournisseur",
+      "tsl_plural_value": "Fournisseurs",
       "tsl_help": null,
       "row_module_id__mdl_name": "Training"
      }

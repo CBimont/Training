@@ -5,6 +5,51 @@
 #             |_| Module: Training 0.1
 basePath: /api
 paths:
+  /rest/TrnSupplier:
+    get:
+      summary: Search TrnSupplier business object records or get contextualized metadata
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-search
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/ArrayOfTrnSupplier'
+          description: Success in searching business object records (or in getting
+            contextualized business object metadata, documentation, ...)
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+      parameters:
+      - in: query
+        name: _metadata
+        description: Metadata?
+        type: boolean
+        required: false
+      - in: query
+        name: _count
+        description: Count?
+        type: boolean
+        required: false
+      - in: query
+        name: _doc
+        description: Documentation?
+        type: boolean
+        required: false
+      - in: query
+        name: trnSupCode
+        description: Search filter for Code
+        type: string
+        required: false
+      tags:
+      - TrnSupplier
   /login:
     get:
       summary: Login (obtain bearer token)
@@ -33,6 +78,168 @@ paths:
         - token
       tags:
       - session
+  /rest/TrnSupplier/{row_id}:
+    post:
+      summary: Create a new TrnSupplier business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-create
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnSupplier'
+          description: Success in creating a new business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnSupplier'
+        in: body
+        name: body
+      tags:
+      - TrnSupplier
+      consumes:
+      - application/json
+    get:
+      summary: Get a TrnSupplier business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-get
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnSupplier'
+          description: Success in getting a single business object record
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - in: query
+        name: _inline_documents
+        description: Inline documents?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_thumbnails
+        description: Inline documents' thumbnails?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_objects
+        description: Inline objects?
+        type: boolean
+        required: false
+      tags:
+      - TrnSupplier
+    delete:
+      summary: Delete a TrnSupplier business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-delete
+      responses:
+        '200':
+          description: Success in deleting a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnSupplier
+    put:
+      summary: Update a TrnSupplier business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-update
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnSupplier'
+          description: Success in updating a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnSupplier'
+        in: body
+        name: body
+      tags:
+      - TrnSupplier
+      consumes:
+      - application/json
   /logout:
     get:
       summary: Logout (revoke bearer token)
@@ -93,6 +300,23 @@ definitions:
         type: integer
         enum:
         - 404
+  TrnSupplier:
+    description: Supplier
+    type: object
+    properties:
+      trnSupCode:
+        description: Code
+        type: string
+        maxLength: 100
+      row_id:
+        description: Unique technical row ID
+        type: string
+        maxLength: 11
+  ArrayOfTrnSupplier:
+    description: List of Suppliers
+    type: array
+    items:
+      $ref: '#/definitions/TrnSupplier'
   ActionResult:
     description: Action result
     type: object
@@ -210,3 +434,6 @@ info:
   description: API for module Training
   title: Training
   version: '0.1'
+tags:
+- name: TrnSupplier
+  description: Supplier
