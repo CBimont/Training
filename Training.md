@@ -49,10 +49,13 @@ Business models
 | _Ref. `trnOrdPrdId.trnPrdReference`_                         | _char(100)_                              |          |           |          | -                                                                                |
 | _Ref. `trnOrdPrdId.trnPrdSupId`_                             | _id_                                     |          |           |          | -                                                                                |
 | _Ref. `trnPrdSupId.trnSupCode`_                              | _char(100)_                              |          |           |          | -                                                                                |
+| _Ref. `trnOrdPrdId.trnPrdPrice`_                             | _float(100, 2)_                          |          |           |          | -                                                                                |
+| _Ref. `trnOrdPrdId.trnPrdStock`_                             | _int(100)_                               |          |           |          | -                                                                                |
 | `trnOrdCliId` link to **`TrnClient`**                        | id                                       | yes*     | yes       |          | -                                                                                |
 | _Ref. `trnOrdCliId.trnCliFirstName`_                         | _char(100)_                              |          |           |          | -                                                                                |
 | _Ref. `trnOrdCliId.trnCliLastName`_                          | _char(100)_                              |          |           |          | -                                                                                |
 | `trnOrdState`                                                | enum(100) using `TRN_ORD_STATE` list     | yes      | yes       |          | -                                                                                |
+| `trnOrdTotal`                                                | int(100)                                 |          |           |          | -                                                                                |
 
 ### Lists
 
@@ -80,6 +83,10 @@ Business models
 | `trnPrdSupId` link to **`TrnSupplier`**                      | id                                       | yes*     | yes       |          | -                                                                                |
 | _Ref. `trnPrdSupId.trnSupCode`_                              | _char(100)_                              |          |           |          | -                                                                                |
 | _Ref. `trnPrdSupId.trnSupName`_                              | _char(100)_                              |          |           |          | -                                                                                |
+
+### Custom actions
+
+* `IncreaseStock`: 
 
 `TrnSupplier` business object definition
 ----------------------------------------

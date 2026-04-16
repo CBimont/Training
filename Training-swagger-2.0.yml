@@ -524,6 +524,40 @@ paths:
           description: Unauthorized
       tags:
       - session
+  /rest/TrnSupplier/{row_id}/publication:TrnSupPublication:
+    get:
+      summary: Call a custom publication for a TrnSupplier business object record
+        or for all records
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-publication-trnsuppublication
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/PublicationResult'
+          description: Success in calling the custom publication
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnSupplier
   /rest/TrnClient:
     get:
       summary: Search TrnClient business object records or get contextualized metadata
@@ -952,6 +986,18 @@ paths:
         type: boolean
         required: false
       - in: query
+        name: _crosstab
+        description: Apply pivot table
+        type: string
+        required: false
+        enum:
+        - TrnOrderTc
+      - in: query
+        name: _crosstabcubes
+        description: Pivot table data as cubes?
+        type: boolean
+        required: false
+      - in: query
         name: trnOrdNumber
         description: Search filter for Number
         type: integer
@@ -982,9 +1028,19 @@ paths:
         type: string
         required: false
       - in: query
+        name: trnOrdPrdId__trnPrdPrice
+        description: Search filter for Product Price
+        type: number
+        required: false
+      - in: query
         name: trnOrdPrdId__trnPrdSupId__trnSupCode
         description: Search filter for Product Supplier Code
         type: string
+        required: false
+      - in: query
+        name: trnOrdPrdId__trnPrdStock
+        description: Search filter for Product Stock
+        type: integer
         required: false
       - in: query
         name: trnOrdCliId
@@ -1011,6 +1067,11 @@ paths:
         - C
         - V
         - S
+      - in: query
+        name: trnOrdTotal
+        description: Search filter for Total
+        type: integer
+        required: false
       tags:
       - TrnOrder
   /:
@@ -1210,18 +1271,16 @@ definitions:
     description: Order
     type: object
     properties:
-      trnOrdPrdId__trnPrdReference:
-        description: Product Reference
-        type: string
-        maxLength: 100
-      trnOrdPrdId__trnPrdSupId:
-        description: Product Supplier
-        type: string
-        maxLength: 11
+      trnOrdPrdId__trnPrdStock:
+        description: Product Stock
+        type: integer
       trnOrdCliId__trnCliFirstName:
         description: Client First Name
         type: string
         maxLength: 100
+      trnOrdPrdId__trnPrdPrice:
+        description: Product Price
+        type: number
       trnOrdDate:
         description: Date
         type: string
@@ -1231,10 +1290,9 @@ definitions:
         description: Product Supplier Code
         type: string
         maxLength: 100
-      row_id:
-        description: Unique technical row ID
-        type: string
-        maxLength: 11
+      trnOrdTotal:
+        description: Total
+        type: integer
       trnOrdNumber:
         description: Number
         type: integer
@@ -1263,6 +1321,18 @@ definitions:
         description: Client Last Name
         type: string
         maxLength: 100
+      trnOrdPrdId__trnPrdReference:
+        description: Product Reference
+        type: string
+        maxLength: 100
+      trnOrdPrdId__trnPrdSupId:
+        description: Product Supplier
+        type: string
+        maxLength: 11
+      row_id:
+        description: Unique technical row ID
+        type: string
+        maxLength: 11
   ActionResult:
     description: Action result
     type: object

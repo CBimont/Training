@@ -171,18 +171,16 @@ components:
       description: Order
       type: object
       properties:
-        trnOrdPrdId__trnPrdReference:
-          description: Product Reference
-          type: string
-          maxLength: 100
-        trnOrdPrdId__trnPrdSupId:
-          description: Product Supplier
-          type: string
-          maxLength: 11
+        trnOrdPrdId__trnPrdStock:
+          description: Product Stock
+          type: integer
         trnOrdCliId__trnCliFirstName:
           description: Client First Name
           type: string
           maxLength: 100
+        trnOrdPrdId__trnPrdPrice:
+          description: Product Price
+          type: number
         trnOrdDate:
           description: Date
           type: string
@@ -192,10 +190,9 @@ components:
           description: Product Supplier Code
           type: string
           maxLength: 100
-        row_id:
-          description: Unique technical row ID
-          type: string
-          maxLength: 11
+        trnOrdTotal:
+          description: Total
+          type: integer
         trnOrdNumber:
           description: Number
           type: integer
@@ -224,6 +221,18 @@ components:
           description: Client Last Name
           type: string
           maxLength: 100
+        trnOrdPrdId__trnPrdReference:
+          description: Product Reference
+          type: string
+          maxLength: 100
+        trnOrdPrdId__trnPrdSupId:
+          description: Product Supplier
+          type: string
+          maxLength: 11
+        row_id:
+          description: Unique technical row ID
+          type: string
+          maxLength: 11
     ActionResult:
       description: Action result
       type: object
@@ -925,6 +934,47 @@ paths:
                 $ref: '#/components/schemas/Error401'
       tags:
       - session
+  /rest/TrnSupplier/{row_id}/publication:TrnSupPublication:
+    get:
+      summary: Call a custom publication for a TrnSupplier business object record
+        or for all records
+      security:
+      - bearerAuth: []
+      operationId: obj-trnsupplier-publication-trnsuppublication
+      responses:
+        '200':
+          description: Success in calling the custom publication
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PublicationResult'
+        '401':
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error401'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error500'
+        '404':
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error404'
+      parameters:
+      - schema:
+          type: string
+        in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        required: true
+      tags:
+      - TrnSupplier
   /rest/TrnClient:
     get:
       summary: Search TrnClient business object records or get contextualized metadata
@@ -1438,6 +1488,20 @@ paths:
         description: Documentation?
         required: false
       - schema:
+          type: string
+          enum:
+          - TrnOrderTc
+        in: query
+        name: _crosstab
+        description: Apply pivot table
+        required: false
+      - schema:
+          type: boolean
+        in: query
+        name: _crosstabcubes
+        description: Pivot table data as cubes?
+        required: false
+      - schema:
           type: integer
         in: query
         name: trnOrdNumber
@@ -1474,10 +1538,22 @@ paths:
         description: Search filter for Product Supplier
         required: false
       - schema:
+          type: number
+        in: query
+        name: trnOrdPrdId__trnPrdPrice
+        description: Search filter for Product Price
+        required: false
+      - schema:
           type: string
         in: query
         name: trnOrdPrdId__trnPrdSupId__trnSupCode
         description: Search filter for Product Supplier Code
+        required: false
+      - schema:
+          type: integer
+        in: query
+        name: trnOrdPrdId__trnPrdStock
+        description: Search filter for Product Stock
         required: false
       - schema:
           type: string
@@ -1507,6 +1583,12 @@ paths:
         in: query
         name: trnOrdState
         description: Search filter for State
+        required: false
+      - schema:
+          type: integer
+        in: query
+        name: trnOrdTotal
+        description: Search filter for Total
         required: false
       tags:
       - TrnOrder
