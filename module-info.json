@@ -1,0 +1,9 @@
+{
+    "date": "2026-04-16 15:37:03",
+    "name": "Training",
+    "format": "json",
+    "files": ["Training.json"],
+    "repository": {"origin": {"uri": "https://github.com/CBimont/Training.git"}},
+    "version": "0.1",
+    "platform": "6.3.7"
+}

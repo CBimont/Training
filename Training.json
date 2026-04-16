@@ -1,0 +1,201 @@
+{
+ "object": "Module",
+ "userkey": "Training",
+ "item": {
+  "mdl_name": "Training",
+  "mdl_prefix": "trn",
+  "mdl_version": "0.1",
+  "mdl_type": "A",
+  "mdl_icon": null,
+  "mdl_url": "{\n    \"type\": \"git\",\n    \"origin\": {\"uri\": \"https://github.com/CBimont/Training.git\"}\n}",
+  "mdl_comment": "**Training module**  \nThe branches correspond to the correction for each part"
+ },
+ "links": [
+  {
+   "object": "View",
+   "label": "Views",
+   "icon": "img/system/view",
+   "field": "row_module_id",
+   "list": [{
+    "object": "View",
+    "userkey": "TrainingScope",
+    "item": {
+     "viw_name": "TrainingScope",
+     "viw_type": "H",
+     "viw_ui": null,
+     "viw_order": 1,
+     "viw_icon": "products",
+     "viw_disp_id__dis_code": null,
+     "viw_scope": null,
+     "row_module_id__mdl_name": "Training",
+     "viw_theme_id__thm_name": null,
+     "viw_lang": null
+    }
+   }]
+  },
+  {
+   "object": "Group",
+   "label": "Groups",
+   "icon": "img/system/group",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Group",
+    "userkey": "TRN_SUPERADMIN",
+    "item": {
+     "grp_name": "TRN_SUPERADMIN",
+     "grp_comment": null,
+     "grp_type": ["G"],
+     "grp_parent_id__grp_name": null,
+     "grp_home_id__viw_name": "TrainingScope",
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "Domain",
+   "label": "Domains",
+   "icon": "img/system/domain",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Domain",
+    "userkey": "TrnDomain",
+    "item": {
+     "obd_name": "TrnDomain",
+     "obd_comment": null,
+     "obd_type": "D",
+     "obd_view_id__viw_name": null,
+     "obd_nohome": true,
+     "obd_icon": null,
+     "obd_order": null,
+     "obd_domain_id__obd_name": null,
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "ViewGroup",
+   "label": "Active group",
+   "icon": "object",
+   "field": "row_module_id",
+   "list": [{
+    "object": "ViewGroup",
+    "userkey": "TrainingScope~TRN_SUPERADMIN",
+    "item": {
+     "vig_view_id__viw_name": "TrainingScope",
+     "vig_group_id__grp_name": "TRN_SUPERADMIN",
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  },
+  {
+   "object": "TranslateDomain",
+   "label": "Domain translation",
+   "icon": "img/system/translation",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "TranslateDomain",
+     "userkey": "Domain(TrnDomain)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "Domain",
+       "label": "Domain",
+       "userkeylabel": "TrnDomain",
+       "icon": "img/system/domain",
+       "item": {"obd_name": "TrnDomain"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "My App",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateDomain",
+     "userkey": "Domain(TrnDomain)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "Domain",
+       "label": "Domain",
+       "userkeylabel": "TrnDomain",
+       "icon": "img/system/domain",
+       "item": {"obd_name": "TrnDomain"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Mon Application",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "TranslateView",
+   "label": "View translation",
+   "icon": "img/system/translation",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "TranslateView",
+     "userkey": "View(TrainingScope)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "View",
+       "label": "View",
+       "userkeylabel": "TrainingScope",
+       "icon": "img/system/view",
+       "item": {"viw_name": "TrainingScope"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Training scope",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateView",
+     "userkey": "View(TrainingScope)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "View",
+       "label": "View",
+       "userkeylabel": "TrainingScope",
+       "icon": "img/system/view",
+       "item": {"viw_name": "TrainingScope"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Training scope",
+      "tsl_help": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "Permission",
+   "label": "Permissions",
+   "icon": "img/system/state_transition_permission",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Permission",
+    "userkey": "TRN_SUPERADMIN~Domain(TrnDomain)~",
+    "item": {
+     "prm_group_id__grp_name": "TRN_SUPERADMIN",
+     "prm_object": {
+      "object": "Domain",
+      "label": "Domain",
+      "userkeylabel": "TrnDomain",
+      "icon": "img/system/domain",
+      "item": {"obd_name": "TrnDomain"}
+     },
+     "prm_perm": true,
+     "prm_upd": false,
+     "prm_req": false,
+     "prm_prop": null,
+     "prm_value": null,
+     "row_module_id__mdl_name": "Training"
+    }
+   }]
+  }
+ ]
+}
