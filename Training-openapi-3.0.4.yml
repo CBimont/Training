@@ -199,6 +199,15 @@ components:
         trnOrdNumber:
           description: Number
           type: integer
+        trnOrdState:
+          description: State
+          type: string
+          maxLength: 100
+          enum:
+          - P
+          - C
+          - V
+          - S
         trnOrdPrdId:
           description: Product
           type: string
@@ -1487,6 +1496,17 @@ paths:
         in: query
         name: trnOrdCliId__trnCliLastName
         description: Search filter for Client Last Name
+        required: false
+      - schema:
+          type: string
+          enum:
+          - P
+          - C
+          - V
+          - S
+        in: query
+        name: trnOrdState
+        description: Search filter for State
         required: false
       tags:
       - TrnOrder

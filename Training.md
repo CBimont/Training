@@ -52,6 +52,15 @@ Business models
 | `trnOrdCliId` link to **`TrnClient`**                        | id                                       | yes*     | yes       |          | -                                                                                |
 | _Ref. `trnOrdCliId.trnCliFirstName`_                         | _char(100)_                              |          |           |          | -                                                                                |
 | _Ref. `trnOrdCliId.trnCliLastName`_                          | _char(100)_                              |          |           |          | -                                                                                |
+| `trnOrdState`                                                | enum(100) using `TRN_ORD_STATE` list     | yes      | yes       |          | -                                                                                |
+
+### Lists
+
+* `TRN_ORD_STATE`
+    - `P` Pending
+    - `C` Canceled
+    - `V` Validated
+    - `S` Shipped
 
 `TrnProduct` business object definition
 ---------------------------------------

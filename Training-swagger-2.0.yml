@@ -1001,6 +1001,16 @@ paths:
         description: Search filter for Client Last Name
         type: string
         required: false
+      - in: query
+        name: trnOrdState
+        description: Search filter for State
+        type: string
+        required: false
+        enum:
+        - P
+        - C
+        - V
+        - S
       tags:
       - TrnOrder
   /:
@@ -1228,6 +1238,15 @@ definitions:
       trnOrdNumber:
         description: Number
         type: integer
+      trnOrdState:
+        description: State
+        type: string
+        maxLength: 100
+        enum:
+        - P
+        - C
+        - V
+        - S
       trnOrdPrdId:
         description: Product
         type: string
