@@ -7,7 +7,7 @@
   "mdl_version": "0.1",
   "mdl_type": "A",
   "mdl_icon": null,
-  "mdl_url": "{\n    \"type\": \"git\",\n    \"origin\": {\"uri\": \"https://github.com/CBimont/Training.git\"},\n    \"branch\": \"2.1\"\n}",
+  "mdl_url": "{\n    \"type\": \"git\",\n    \"origin\": {\"uri\": \"https://github.com/CBimont/Training.git\"},\n    \"branch\": \"2.3\"\n}",
   "mdl_comment": "**Training module**  \nThe branches correspond to the correction for each part"
  },
  "links": [
@@ -30,6 +30,32 @@
      "row_module_id__mdl_name": "Training",
      "viw_theme_id__thm_name": null,
      "viw_lang": null
+    }
+   }]
+  },
+  {
+   "object": "Model",
+   "label": "Data model",
+   "icon": "img/system/model",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Model",
+    "userkey": "TrnModel",
+    "item": {
+     "mod_name": "TrnModel",
+     "mod_template_id__mtp_name": "ModelBusinessObject",
+     "mod_json": null,
+     "mod_doc": {
+      "path": "files/Model/TrnModel.svg",
+      "mime": "image/svg+xml",
+      "name": "model.svg"
+     },
+     "mod_image": {
+      "path": "files/Model/TrnModel.png",
+      "mime": "image/png",
+      "name": "TrnModel.png"
+     },
+     "row_module_id__mdl_name": "Training"
     }
    }]
   },
@@ -294,6 +320,53 @@
     },
     {
      "object": "Field",
+     "userkey": "trnOrdCliId",
+     "item": {
+      "fld_name": "trnOrdCliId",
+      "fld_dbname": "trn_ord_cli_id",
+      "fld_visible": "3",
+      "fld_updatable": [
+       "2",
+       "3"
+      ],
+      "fld_required": true,
+      "fld_fonctid": true,
+      "fld_research": "1",
+      "fld_researchreq": "0",
+      "fld_sort": "C",
+      "fld_more": false,
+      "fld_listmore": false,
+      "fld_listsum": null,
+      "fld_exportable": true,
+      "fld_tray": null,
+      "fld_type": "0",
+      "fld_type_id__flt_code": null,
+      "fld_list_id__lov_name": null,
+      "fld_copy": true,
+      "fld_size": 11,
+      "fld_minsize": null,
+      "fld_precision": null,
+      "fld_fromdate_id__fld_name": null,
+      "fld_dfault": null,
+      "fld_indexable": false,
+      "fld_autocomp": "0",
+      "fld_groupby": false,
+      "fld_updall": true,
+      "fld_case": null,
+      "fld_righttoleft": false,
+      "fld_rendering": null,
+      "fld_speech": null,
+      "fld_calc": null,
+      "fld_objlist": null,
+      "fld_comment": null,
+      "fld_classification": null,
+      "fld_anon": null,
+      "row_module_id__mdl_name": "Training",
+      "fld_incrementsyntax": null
+     }
+    },
+    {
+     "object": "Field",
      "userkey": "trnOrdDate",
      "item": {
       "fld_name": "trnOrdDate",
@@ -365,6 +438,53 @@
       "fld_list_id__lov_name": null,
       "fld_copy": true,
       "fld_size": 100,
+      "fld_minsize": null,
+      "fld_precision": null,
+      "fld_fromdate_id__fld_name": null,
+      "fld_dfault": null,
+      "fld_indexable": false,
+      "fld_autocomp": "0",
+      "fld_groupby": false,
+      "fld_updall": true,
+      "fld_case": null,
+      "fld_righttoleft": false,
+      "fld_rendering": null,
+      "fld_speech": null,
+      "fld_calc": null,
+      "fld_objlist": null,
+      "fld_comment": null,
+      "fld_classification": null,
+      "fld_anon": null,
+      "row_module_id__mdl_name": "Training",
+      "fld_incrementsyntax": null
+     }
+    },
+    {
+     "object": "Field",
+     "userkey": "trnOrdPrdId",
+     "item": {
+      "fld_name": "trnOrdPrdId",
+      "fld_dbname": "trn_ord_prd_id",
+      "fld_visible": "3",
+      "fld_updatable": [
+       "2",
+       "3"
+      ],
+      "fld_required": true,
+      "fld_fonctid": true,
+      "fld_research": "1",
+      "fld_researchreq": "0",
+      "fld_sort": "C",
+      "fld_more": false,
+      "fld_listmore": false,
+      "fld_listsum": null,
+      "fld_exportable": true,
+      "fld_tray": null,
+      "fld_type": "0",
+      "fld_type_id__flt_code": null,
+      "fld_list_id__lov_name": null,
+      "fld_copy": true,
+      "fld_size": 11,
       "fld_minsize": null,
       "fld_precision": null,
       "fld_fromdate_id__fld_name": null,
@@ -717,6 +837,53 @@
     },
     {
      "object": "Field",
+     "userkey": "trnPrdSupId",
+     "item": {
+      "fld_name": "trnPrdSupId",
+      "fld_dbname": "trn_prd_sup_id",
+      "fld_visible": "3",
+      "fld_updatable": [
+       "2",
+       "3"
+      ],
+      "fld_required": true,
+      "fld_fonctid": true,
+      "fld_research": "1",
+      "fld_researchreq": "0",
+      "fld_sort": "C",
+      "fld_more": false,
+      "fld_listmore": false,
+      "fld_listsum": null,
+      "fld_exportable": true,
+      "fld_tray": null,
+      "fld_type": "0",
+      "fld_type_id__flt_code": null,
+      "fld_list_id__lov_name": null,
+      "fld_copy": true,
+      "fld_size": 11,
+      "fld_minsize": null,
+      "fld_precision": null,
+      "fld_fromdate_id__fld_name": null,
+      "fld_dfault": null,
+      "fld_indexable": false,
+      "fld_autocomp": "0",
+      "fld_groupby": false,
+      "fld_updall": true,
+      "fld_case": null,
+      "fld_righttoleft": false,
+      "fld_rendering": null,
+      "fld_speech": null,
+      "fld_calc": null,
+      "fld_objlist": null,
+      "fld_comment": null,
+      "fld_classification": null,
+      "fld_anon": null,
+      "row_module_id__mdl_name": "Training",
+      "fld_incrementsyntax": null
+     }
+    },
+    {
+     "object": "Field",
      "userkey": "trnSupCode",
      "item": {
       "fld_name": "trnSupCode",
@@ -976,7 +1143,7 @@
      "userkey": "TrnOrder",
      "item": {
       "tpl_name": "TrnOrder",
-      "tpl_ui": "<div class=\"area\" data-area=\"1\"><\/div>",
+      "tpl_ui": "<div class=\"row\">\n  <div class=\"col-sm-6\">\n    <div class=\"area\" data-area=\"3\"><\/div>\n  <\/div>\n  <div class=\"col-sm-6\">\n    <div class=\"area\" data-area=\"2\"><\/div>\n    <div class=\"area\" data-area=\"1\"><\/div>\n  <\/div>\n<\/div>",
       "tpl_min": null,
       "tpl_image": null,
       "tpl_grid": null,
@@ -989,7 +1156,7 @@
      "userkey": "TrnProduct",
      "item": {
       "tpl_name": "TrnProduct",
-      "tpl_ui": "<div class=\"area\" data-area=\"1\"><\/div>",
+      "tpl_ui": "<div>\n  <div class=\"area\" data-area=\"1\"><\/div>\n  <div class=\"row\">\n    <div class=\"area col-sm-7\" data-area=\"2\"><\/div>\n    <div class=\"area compact col-sm-5\" data-area=\"3\"><\/div>\n  <\/div>\n<\/div>",
       "tpl_min": null,
       "tpl_image": null,
       "tpl_grid": null,
@@ -1002,7 +1169,7 @@
      "userkey": "TrnSupplier",
      "item": {
       "tpl_name": "TrnSupplier",
-      "tpl_ui": "<div class=\"area\" data-area=\"1\"><\/div>",
+      "tpl_ui": "<div class=\"row\">\n  <div class=\"area col-sm-8\" data-area=\"1\"><\/div>\n  <div class=\"area col-sm-4\" data-area=\"2\"><\/div>\n<\/div>",
       "tpl_min": null,
       "tpl_image": null,
       "tpl_grid": null,
@@ -1025,8 +1192,8 @@
       "ofa_name": "TrnClient-1",
       "ofa_position": 1,
       "ofa_title": true,
-      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnCliFirstName\"><\/div>\n  <div class=\"field\" data-field=\"trnCliLastName\"><\/div>\n  <div class=\"field\" data-field=\"trnCliEmail\"><\/div>\n  <div class=\"field\" data-field=\"trnCliTelephone\"><\/div>\n  <div class=\"field\" data-field=\"trnCliAddress\"><\/div>\n<\/div>",
-      "ofa_icon": "star",
+      "ofa_ui": "<div>\n  <div class=\"row\">\n    <div class=\"col-sm-3\">\n      <div class=\"field\" data-field=\"trnCliFirstName\"><\/div>\n    <\/div>\n    <div class=\"col-sm-3\">\n      <div class=\"field\" data-field=\"trnCliLastName\"><\/div>\n    <\/div>\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnCliEmail\"><\/div>\n    <\/div>\n  <\/div>\n  <div class=\"row\">\n    <div class=\"col-sm-3\">\n      <div class=\"field\" data-field=\"trnCliTelephone\"><\/div>\n    <\/div>\n    <div class=\"col-sm-9\">\n      <div class=\"field\" data-field=\"trnCliAddress\"><\/div>\n    <\/div>\n  <\/div>\n<\/div>",
+      "ofa_icon": "img/color/view_user",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -1037,8 +1204,32 @@
       "ofa_name": "TrnOrder-1",
       "ofa_position": 1,
       "ofa_title": true,
+      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnOrdPrdId\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdPrdId__trnPrdReference\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdPrdId__trnPrdSupId\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdPrdId__trnPrdSupId__trnSupCode\"><\/div>\n<\/div>",
+      "ofa_icon": "products",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "ObjectFieldArea",
+     "userkey": "TrnOrder-2",
+     "item": {
+      "ofa_name": "TrnOrder-2",
+      "ofa_position": 2,
+      "ofa_title": true,
+      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnOrdCliId\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdCliId__trnCliFirstName\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdCliId__trnCliLastName\"><\/div>\n<\/div>",
+      "ofa_icon": "user",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "ObjectFieldArea",
+     "userkey": "TrnOrder-3",
+     "item": {
+      "ofa_name": "TrnOrder-3",
+      "ofa_position": 3,
+      "ofa_title": true,
       "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnOrdNumber\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdQuantity\"><\/div>\n  <div class=\"field\" data-field=\"trnOrdDate\"><\/div>\n<\/div>",
-      "ofa_icon": "star",
+      "ofa_icon": "box",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -1049,8 +1240,32 @@
       "ofa_name": "TrnProduct-1",
       "ofa_position": 1,
       "ofa_title": true,
-      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnPrdReference\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdPrice\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdStock\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdName\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdDescription\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdPhoto\"><\/div>\n<\/div>",
-      "ofa_icon": "star",
+      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnPrdSupId\"><\/div>\n  <div class=\"row\">\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnPrdSupId__trnSupCode\"><\/div>\n    <\/div>\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnPrdSupId__trnSupName\"><\/div>\n    <\/div>\n  <\/div>\n<\/div>",
+      "ofa_icon": "img/color/building",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "ObjectFieldArea",
+     "userkey": "TrnProduct-2",
+     "item": {
+      "ofa_name": "TrnProduct-2",
+      "ofa_position": 2,
+      "ofa_title": true,
+      "ofa_ui": "<div>\n  <div class=\"row\">\n    <div class=\"col-sm-3\">\n      <div class=\"field\" data-field=\"trnPrdReference\"><\/div>\n    <\/div>\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnPrdName\"><\/div>\n    <\/div>\n    <div class=\"col-sm-3\"><\/div>\n  <\/div>\n  <div class=\"row\">\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnPrdDescription\"><\/div>\n    <\/div>\n    <div class=\"col-sm-6\">\n      <div class=\"field\" data-field=\"trnPrdPhoto\"><\/div>\n    <\/div>\n  <\/div>\n<\/div>",
+      "ofa_icon": "img/color/box",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "ObjectFieldArea",
+     "userkey": "TrnProduct-3",
+     "item": {
+      "ofa_name": "TrnProduct-3",
+      "ofa_position": 3,
+      "ofa_title": true,
+      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnPrdPrice\"><\/div>\n  <div class=\"field\" data-field=\"trnPrdStock\"><\/div>\n<\/div>",
+      "ofa_icon": "img/color/money",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -1061,8 +1276,20 @@
       "ofa_name": "TrnSupplier-1",
       "ofa_position": 1,
       "ofa_title": true,
-      "ofa_ui": "<div>\n  <div class=\"field\" data-field=\"trnSupCode\"><\/div>\n  <div class=\"field\" data-field=\"trnSupName\"><\/div>\n  <div class=\"field\" data-field=\"trnSupTelephone\"><\/div>\n  <div class=\"field\" data-field=\"trnSupLogo\"><\/div>\n  <div class=\"field\" data-field=\"trnSupWebsite\"><\/div>\n<\/div>",
-      "ofa_icon": "star",
+      "ofa_ui": "<div class=\"row\">\n  <div class=\"col-sm-6\">\n    <div class=\"field\" data-field=\"trnSupCode\"><\/div>\n    <div class=\"field\" data-field=\"trnSupTelephone\"><\/div>\n  <\/div>\n  <div class=\"col-sm-6\">\n    <div class=\"field\" data-field=\"trnSupName\"><\/div>\n    <div class=\"field\" data-field=\"trnSupWebsite\"><\/div>\n  <\/div>\n<\/div>",
+      "ofa_icon": "img/color/building",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "ObjectFieldArea",
+     "userkey": "TrnSupplier-2",
+     "item": {
+      "ofa_name": "TrnSupplier-2",
+      "ofa_position": 2,
+      "ofa_title": true,
+      "ofa_ui": "<div class=\"field\" data-field=\"trnSupLogo\"><\/div>",
+      "ofa_icon": "img/color/image_file",
       "row_module_id__mdl_name": "Training"
      }
     }
@@ -1131,7 +1358,7 @@
       ],
       "obo_useform": true,
       "obo_title": null,
-      "obo_icon": null,
+      "obo_icon": "user",
       "obo_refcount": false,
       "obo_tree": false,
       "obo_viewmode": "T",
@@ -1219,7 +1446,7 @@
       ],
       "obo_useform": true,
       "obo_title": null,
-      "obo_icon": null,
+      "obo_icon": "box",
       "obo_refcount": false,
       "obo_tree": false,
       "obo_viewmode": "T",
@@ -1307,7 +1534,7 @@
       ],
       "obo_useform": true,
       "obo_title": null,
-      "obo_icon": null,
+      "obo_icon": "products",
       "obo_refcount": false,
       "obo_tree": false,
       "obo_viewmode": "T",
@@ -1395,7 +1622,7 @@
       ],
       "obo_useform": true,
       "obo_title": null,
-      "obo_icon": null,
+      "obo_icon": "img/color/building",
       "obo_refcount": false,
       "obo_tree": false,
       "obo_viewmode": "T",
@@ -1664,7 +1891,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnOrder-1",
+      "obf_area_id__ofa_name": "TrnOrder-3",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1700,7 +1927,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnOrder-1",
+      "obf_area_id__ofa_name": "TrnOrder-3",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1736,11 +1963,263 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-3",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": null,
+      "obf_joined_id__obf_field_id__fld_name": null,
+      "obf_joined_id__obf_order": null
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnOrdPrdId~100",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnOrdPrdId",
+      "obf_order": 100,
+      "obf_group_by": null,
+      "obf_dfault_order": 1,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": null,
+      "obf_ref_object_id__obo_name": "TrnProduct",
+      "obf_cascad": "R",
+      "obf_card": "0,n",
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
       "obf_area_id__ofa_name": "TrnOrder-1",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
       "obf_joined_id__obf_order": null
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnPrdReference~110",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnPrdReference",
+      "obf_order": 110,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnOrdPrdId",
+      "obf_ref_object_id__obo_name": "TrnProduct",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-1",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnOrder",
+      "obf_joined_id__obf_field_id__fld_name": "trnOrdPrdId",
+      "obf_joined_id__obf_order": 100
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnPrdSupId~120",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnPrdSupId",
+      "obf_order": 120,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnOrdPrdId",
+      "obf_ref_object_id__obo_name": "TrnProduct",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-1",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnOrder",
+      "obf_joined_id__obf_field_id__fld_name": "trnOrdPrdId",
+      "obf_joined_id__obf_order": 100
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnSupCode~130",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnSupCode",
+      "obf_order": 130,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnPrdSupId",
+      "obf_ref_object_id__obo_name": "TrnSupplier",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-1",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnOrder",
+      "obf_joined_id__obf_field_id__fld_name": "trnPrdSupId",
+      "obf_joined_id__obf_order": 120
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnOrdCliId~200",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnOrdCliId",
+      "obf_order": 200,
+      "obf_group_by": null,
+      "obf_dfault_order": 1,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": null,
+      "obf_ref_object_id__obo_name": "TrnClient",
+      "obf_cascad": "R",
+      "obf_card": "0,n",
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-2",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": null,
+      "obf_joined_id__obf_field_id__fld_name": null,
+      "obf_joined_id__obf_order": null
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnCliFirstName~210",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnCliFirstName",
+      "obf_order": 210,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnOrdCliId",
+      "obf_ref_object_id__obo_name": "TrnClient",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-2",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnOrder",
+      "obf_joined_id__obf_field_id__fld_name": "trnOrdCliId",
+      "obf_joined_id__obf_order": 200
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnOrder~trnCliLastName~220",
+     "item": {
+      "obf_object_id__obo_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnCliLastName",
+      "obf_order": 220,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnOrdCliId",
+      "obf_ref_object_id__obo_name": "TrnClient",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnOrder-2",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnOrder",
+      "obf_joined_id__obf_field_id__fld_name": "trnOrdCliId",
+      "obf_joined_id__obf_order": 200
      }
     },
     {
@@ -1772,7 +2251,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnProduct-1",
+      "obf_area_id__ofa_name": "TrnProduct-2",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1808,7 +2287,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnProduct-1",
+      "obf_area_id__ofa_name": "TrnProduct-3",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1844,7 +2323,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnProduct-1",
+      "obf_area_id__ofa_name": "TrnProduct-3",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1880,7 +2359,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnProduct-1",
+      "obf_area_id__ofa_name": "TrnProduct-2",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1916,7 +2395,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnProduct-1",
+      "obf_area_id__ofa_name": "TrnProduct-2",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -1952,11 +2431,119 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnProduct-2",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": null,
+      "obf_joined_id__obf_field_id__fld_name": null,
+      "obf_joined_id__obf_order": null
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnProduct~trnPrdSupId~100",
+     "item": {
+      "obf_object_id__obo_name": "TrnProduct",
+      "obf_field_id__fld_name": "trnPrdSupId",
+      "obf_order": 100,
+      "obf_group_by": null,
+      "obf_dfault_order": 1,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": null,
+      "obf_ref_object_id__obo_name": "TrnSupplier",
+      "obf_cascad": "R",
+      "obf_card": "0,n",
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
       "obf_area_id__ofa_name": "TrnProduct-1",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
       "obf_joined_id__obf_order": null
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnProduct~trnSupCode~110",
+     "item": {
+      "obf_object_id__obo_name": "TrnProduct",
+      "obf_field_id__fld_name": "trnSupCode",
+      "obf_order": 110,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnPrdSupId",
+      "obf_ref_object_id__obo_name": "TrnSupplier",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnProduct-1",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnProduct",
+      "obf_joined_id__obf_field_id__fld_name": "trnPrdSupId",
+      "obf_joined_id__obf_order": 100
+     }
+    },
+    {
+     "object": "ObjectFieldSystem",
+     "userkey": "TrnProduct~trnSupName~120",
+     "item": {
+      "obf_object_id__obo_name": "TrnProduct",
+      "obf_field_id__fld_name": "trnSupName",
+      "obf_order": 120,
+      "obf_group_by": null,
+      "obf_dfault_order": null,
+      "obf_reorder": null,
+      "obf_input": null,
+      "obf_ref_field_id__fld_name": "trnPrdSupId",
+      "obf_ref_object_id__obo_name": "TrnSupplier",
+      "obf_cascad": null,
+      "obf_card": null,
+      "obf_visible": null,
+      "obf_ref_export": true,
+      "obf_copy": null,
+      "obf_ref_order": null,
+      "obf_fld_visible": null,
+      "obf_fld_required": null,
+      "obf_fld_updatable": null,
+      "obf_fld_research": null,
+      "obf_fld_more": null,
+      "obf_fld_listmore": null,
+      "obf_fld_researchreq": null,
+      "obf_fld_dfault": null,
+      "obf_fld_exportable": null,
+      "obf_fld_uk": null,
+      "obf_area_id__ofa_name": "TrnProduct-1",
+      "row_module_id__mdl_name": "Training",
+      "obf_joined_id__obf_object_id__obo_name": "TrnProduct",
+      "obf_joined_id__obf_field_id__fld_name": "trnPrdSupId",
+      "obf_joined_id__obf_order": 100
      }
     },
     {
@@ -2096,7 +2683,7 @@
       "obf_fld_dfault": null,
       "obf_fld_exportable": null,
       "obf_fld_uk": null,
-      "obf_area_id__ofa_name": "TrnSupplier-1",
+      "obf_area_id__ofa_name": "TrnSupplier-2",
       "row_module_id__mdl_name": "Training",
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
@@ -2137,6 +2724,92 @@
       "obf_joined_id__obf_object_id__obo_name": null,
       "obf_joined_id__obf_field_id__fld_name": null,
       "obf_joined_id__obf_order": null
+     }
+    }
+   ]
+  },
+  {
+   "object": "Link",
+   "label": "Links",
+   "icon": "img/system/link",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "Link",
+     "userkey": "200~TrnOrder~trnOrdCliId",
+     "item": {
+      "obf_ref_object_id__obo_name": "TrnClient",
+      "obf_order": 200,
+      "obf_ref_order": null,
+      "obf_object_id__obj_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnOrdCliId",
+      "obf_cascad": "R",
+      "obf_anon": null,
+      "obf_card": "0,n",
+      "obf_query": null,
+      "obf_filters": null,
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_associate": null,
+      "obf_inline": null,
+      "obf_rendering": null,
+      "obf_treedepth": null,
+      "obf_redolog": null,
+      "obf_area_id__ofa_name": "TrnOrder-2",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "Link",
+     "userkey": "100~TrnOrder~trnOrdPrdId",
+     "item": {
+      "obf_ref_object_id__obo_name": "TrnProduct",
+      "obf_order": 100,
+      "obf_ref_order": null,
+      "obf_object_id__obj_name": "TrnOrder",
+      "obf_field_id__fld_name": "trnOrdPrdId",
+      "obf_cascad": "R",
+      "obf_anon": null,
+      "obf_card": "0,n",
+      "obf_query": null,
+      "obf_filters": null,
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_associate": null,
+      "obf_inline": null,
+      "obf_rendering": null,
+      "obf_treedepth": null,
+      "obf_redolog": null,
+      "obf_area_id__ofa_name": "TrnOrder-1",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "Link",
+     "userkey": "100~TrnProduct~trnPrdSupId",
+     "item": {
+      "obf_ref_object_id__obo_name": "TrnSupplier",
+      "obf_order": 100,
+      "obf_ref_order": null,
+      "obf_object_id__obj_name": "TrnProduct",
+      "obf_field_id__fld_name": "trnPrdSupId",
+      "obf_cascad": "R",
+      "obf_anon": null,
+      "obf_card": "0,n",
+      "obf_query": null,
+      "obf_filters": null,
+      "obf_visible": true,
+      "obf_ref_export": false,
+      "obf_copy": false,
+      "obf_associate": null,
+      "obf_inline": null,
+      "obf_rendering": null,
+      "obf_treedepth": null,
+      "obf_redolog": null,
+      "obf_area_id__ofa_name": "TrnProduct-1",
+      "row_module_id__mdl_name": "Training"
      }
     }
    ]
@@ -3267,6 +3940,138 @@
       "tsl_tooltip": null,
       "row_module_id__mdl_name": "Training"
      }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnPrdSupId)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnPrdSupId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnPrdSupId"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Supplier",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnPrdSupId)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnPrdSupId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnPrdSupId"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Prd sup id",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnOrdPrdId)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnOrdPrdId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnOrdPrdId"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Product",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnOrdPrdId)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnOrdPrdId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnOrdPrdId"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Ord prd id",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnOrdCliId)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnOrdCliId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnOrdCliId"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Client",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateField",
+     "userkey": "Field(trnOrdCliId)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "Field",
+       "label": "Field",
+       "userkeylabel": "trnOrdCliId",
+       "icon": "img/system/field",
+       "item": {"fld_name": "trnOrdCliId"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Ord cli id",
+      "tsl_simplehelp": null,
+      "tsl_plural_value": null,
+      "tsl_short_value": null,
+      "tsl_placeholder": null,
+      "tsl_listhelp": null,
+      "tsl_tooltip": null,
+      "row_module_id__mdl_name": "Training"
+     }
     }
    ]
   },
@@ -3288,7 +4093,7 @@
        "item": {"ofa_name": "TrnSupplier-1"}
       },
       "tsl_lang": "ENU",
-      "tsl_value": "TrnSupplier-1",
+      "tsl_value": "Identification",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3304,7 +4109,7 @@
        "item": {"ofa_name": "TrnSupplier-1"}
       },
       "tsl_lang": "FRA",
-      "tsl_value": "Supplier -1",
+      "tsl_value": "Identification",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3320,7 +4125,7 @@
        "item": {"ofa_name": "TrnProduct-1"}
       },
       "tsl_lang": "ENU",
-      "tsl_value": "Product -1",
+      "tsl_value": "Supplier",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3336,7 +4141,7 @@
        "item": {"ofa_name": "TrnProduct-1"}
       },
       "tsl_lang": "FRA",
-      "tsl_value": "TrnProduct-1",
+      "tsl_value": "Fournisseur",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3352,7 +4157,7 @@
        "item": {"ofa_name": "TrnClient-1"}
       },
       "tsl_lang": "ENU",
-      "tsl_value": "TrnClient-1",
+      "tsl_value": "Identification",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3368,7 +4173,7 @@
        "item": {"ofa_name": "TrnClient-1"}
       },
       "tsl_lang": "FRA",
-      "tsl_value": "Client -1",
+      "tsl_value": "Identification",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3384,7 +4189,7 @@
        "item": {"ofa_name": "TrnOrder-1"}
       },
       "tsl_lang": "ENU",
-      "tsl_value": "TrnOrder-1",
+      "tsl_value": "Product",
       "row_module_id__mdl_name": "Training"
      }
     },
@@ -3400,7 +4205,167 @@
        "item": {"ofa_name": "TrnOrder-1"}
       },
       "tsl_lang": "FRA",
-      "tsl_value": "Order -1",
+      "tsl_value": "Produit",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnSupplier-2)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnSupplier-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnSupplier-2"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Logo",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnSupplier-2)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnSupplier-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnSupplier-2"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Logo",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnProduct-2)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnProduct-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnProduct-2"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Identification",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnProduct-2)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnProduct-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnProduct-2"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Identification",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnProduct-3)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnProduct-3",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnProduct-3"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Stock and pricing",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnProduct-3)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnProduct-3",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnProduct-3"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Stock et prix",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnOrder-2)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnOrder-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnOrder-2"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Client",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnOrder-2)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnOrder-2",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnOrder-2"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Client",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnOrder-3)~ENU",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnOrder-3",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnOrder-3"}
+      },
+      "tsl_lang": "ENU",
+      "tsl_value": "Order",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "TranslateFieldArea",
+     "userkey": "ObjectFieldArea(TrnOrder-3)~FRA",
+     "item": {
+      "tsl_object": {
+       "object": "ObjectFieldArea",
+       "label": "Fields area",
+       "userkeylabel": "TrnOrder-3",
+       "icon": "img/system/field_area",
+       "item": {"ofa_name": "TrnOrder-3"}
+      },
+      "tsl_lang": "FRA",
+      "tsl_value": "Commander",
       "row_module_id__mdl_name": "Training"
      }
     }
@@ -3709,6 +4674,78 @@
       },
       "tsl_lang": "FRA",
       "tsl_value": "B-trn sup logo",
+      "row_module_id__mdl_name": "Training"
+     }
+    }
+   ]
+  },
+  {
+   "object": "Dataset",
+   "label": "Datasets",
+   "icon": "img/color/file",
+   "field": "row_module_id",
+   "list": [{
+    "object": "Dataset",
+    "userkey": "Training~Datas",
+    "item": {
+     "row_module_id__mdl_name": "Training",
+     "dt_name": "Datas",
+     "dt_file": {
+      "path": "data/Datas.xml",
+      "mime": "text/xml",
+      "name": "Training-dataOrdered-20260416171500.xml"
+     },
+     "dt_desc": null,
+     "dt_exportdate_from": null,
+     "dt_exportdate_to": null,
+     "dt_export_format": "xml",
+     "dt_export_zip": false
+    }
+   }]
+  },
+  {
+   "object": "DatasetObject",
+   "label": "Dataset objects (export order)",
+   "icon": "img/color/document",
+   "field": "row_module_id",
+   "list": [
+    {
+     "object": "DatasetObject",
+     "userkey": "Datas~TrnSupplier",
+     "item": {
+      "dto_order": 1,
+      "dto_dt_id__dt_name": "Datas",
+      "dto_obo_id__obo_name": "TrnSupplier",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "DatasetObject",
+     "userkey": "Datas~TrnClient",
+     "item": {
+      "dto_order": 2,
+      "dto_dt_id__dt_name": "Datas",
+      "dto_obo_id__obo_name": "TrnClient",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "DatasetObject",
+     "userkey": "Datas~TrnProduct",
+     "item": {
+      "dto_order": 3,
+      "dto_dt_id__dt_name": "Datas",
+      "dto_obo_id__obo_name": "TrnProduct",
+      "row_module_id__mdl_name": "Training"
+     }
+    },
+    {
+     "object": "DatasetObject",
+     "userkey": "Datas~TrnOrder",
+     "item": {
+      "dto_order": 4,
+      "dto_dt_id__dt_name": "Datas",
+      "dto_obo_id__obo_name": "TrnOrder",
       "row_module_id__mdl_name": "Training"
      }
     }

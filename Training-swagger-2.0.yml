@@ -328,6 +328,21 @@ paths:
         description: Search filter for Photo
         type: string
         required: false
+      - in: query
+        name: trnPrdSupId
+        description: Search filter for Supplier
+        type: string
+        required: false
+      - in: query
+        name: trnPrdSupId__trnSupCode
+        description: Search filter for Supplier Code
+        type: string
+        required: false
+      - in: query
+        name: trnPrdSupId__trnSupName
+        description: Search filter for Supplier Name
+        type: string
+        required: false
       tags:
       - TrnProduct
   /rest/TrnSupplier/{row_id}:
@@ -951,6 +966,41 @@ paths:
         description: Search filter for Date
         type: string
         required: false
+      - in: query
+        name: trnOrdPrdId
+        description: Search filter for Product
+        type: string
+        required: false
+      - in: query
+        name: trnOrdPrdId__trnPrdReference
+        description: Search filter for Product Reference
+        type: string
+        required: false
+      - in: query
+        name: trnOrdPrdId__trnPrdSupId
+        description: Search filter for Product Supplier
+        type: string
+        required: false
+      - in: query
+        name: trnOrdPrdId__trnPrdSupId__trnSupCode
+        description: Search filter for Product Supplier Code
+        type: string
+        required: false
+      - in: query
+        name: trnOrdCliId
+        description: Search filter for Client
+        type: string
+        required: false
+      - in: query
+        name: trnOrdCliId__trnCliFirstName
+        description: Search filter for Client First Name
+        type: string
+        required: false
+      - in: query
+        name: trnOrdCliId__trnCliLastName
+        description: Search filter for Client Last Name
+        type: string
+        required: false
       tags:
       - TrnOrder
   /:
@@ -1068,6 +1118,14 @@ definitions:
       trnPrdPrice:
         description: Price
         type: number
+      trnPrdSupId:
+        description: Supplier
+        type: string
+        maxLength: 11
+      trnPrdSupId__trnSupCode:
+        description: Supplier Code
+        type: string
+        maxLength: 100
       trnPrdStock:
         description: Stock
         type: integer
@@ -1090,6 +1148,10 @@ definitions:
       trnPrdPhoto:
         description: Photo
         type: object
+      trnPrdSupId__trnSupName:
+        description: Supplier Name
+        type: string
+        maxLength: 100
   PublicationResult:
     description: Publication result
     type: object
@@ -1138,11 +1200,27 @@ definitions:
     description: Order
     type: object
     properties:
+      trnOrdPrdId__trnPrdReference:
+        description: Product Reference
+        type: string
+        maxLength: 100
+      trnOrdPrdId__trnPrdSupId:
+        description: Product Supplier
+        type: string
+        maxLength: 11
+      trnOrdCliId__trnCliFirstName:
+        description: Client First Name
+        type: string
+        maxLength: 100
       trnOrdDate:
         description: Date
         type: string
         maxLength: 10
         example: yyyy-MM-dd
+      trnOrdPrdId__trnPrdSupId__trnSupCode:
+        description: Product Supplier Code
+        type: string
+        maxLength: 100
       row_id:
         description: Unique technical row ID
         type: string
@@ -1150,8 +1228,20 @@ definitions:
       trnOrdNumber:
         description: Number
         type: integer
+      trnOrdPrdId:
+        description: Product
+        type: string
+        maxLength: 11
+      trnOrdCliId:
+        description: Client
+        type: string
+        maxLength: 11
       trnOrdQuantity:
         description: Quantity
+        type: string
+        maxLength: 100
+      trnOrdCliId__trnCliLastName:
+        description: Client Last Name
         type: string
         maxLength: 100
   ActionResult:
