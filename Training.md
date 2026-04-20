@@ -32,6 +32,7 @@ Business models
 | `trnCliEmail`                                                | email(100)                               |          | yes       |          | -                                                                                |
 | `trnCliTelephone`                                            | phone(100)                               |          | yes       |          | -                                                                                |
 | `trnCliAddress`                                              | text(100)                                |          | yes       |          | -                                                                                |
+| `trnCliSupplierVirtualId` link to **`TrnSupplier`**          | id                                       |          |           |          | -                                                                                |
 
 `TrnOrder` business object definition
 -------------------------------------
@@ -56,6 +57,8 @@ Business models
 | _Ref. `trnOrdCliId.trnCliLastName`_                          | _char(100)_                              |          |           |          | -                                                                                |
 | `trnOrdState`                                                | enum(100) using `TRN_ORD_STATE` list     | yes      | yes       |          | -                                                                                |
 | `trnOrdTotal`                                                | int(100)                                 |          |           |          | -                                                                                |
+| `trnOrdShippingType`                                         | enum(100) using `TRN_ORD_SHIPPING_TYPE` list |          | yes       |          | -                                                                                |
+| `trnOrdShippingSubType`                                      | enum(100) using `TRN_ORD_SHIPPING_SUB_TYPE` list |          | yes       |          | -                                                                                |
 
 ### Lists
 
@@ -64,6 +67,12 @@ Business models
     - `C` Canceled
     - `V` Validated
     - `S` Shipped
+* `TRN_ORD_SHIPPING_TYPE`
+    - `L` Letter
+    - `P` Parcel
+* `TRN_ORD_SHIPPING_SUB_TYPE`
+    - `R` Regular
+    - `S` Special
 
 `TrnProduct` business object definition
 ---------------------------------------
@@ -88,6 +97,16 @@ Business models
 
 * `IncreaseStock`: 
 
+`TrnProductCheap` business object definition
+--------------------------------------------
+
+
+
+### Fields
+
+| Name                                                         | Type                                     | Required | Updatable | Personal | Description                                                                      |
+|--------------------------------------------------------------|------------------------------------------|----------|-----------|----------|----------------------------------------------------------------------------------|
+
 `TrnSupplier` business object definition
 ----------------------------------------
 
@@ -102,4 +121,10 @@ Business models
 | `trnSupTelephone`                                            | phone(100)                               |          | yes       |          | -                                                                                |
 | `trnSupLogo`                                                 | image                                    |          | yes       |          | -                                                                                |
 | `trnSupWebsite`                                              | url(100)                                 |          | yes       |          | -                                                                                |
+
+`TrnWebService` external object definition
+------------------------------------------
+
+
+
 

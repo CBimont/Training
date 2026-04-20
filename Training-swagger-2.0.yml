@@ -98,168 +98,6 @@ paths:
         - token
       tags:
       - session
-  /rest/TrnOrder/{row_id}:
-    post:
-      summary: Create a new TrnOrder business object record
-      security:
-      - bearerAuth: []
-      produces:
-      - application/json
-      operationId: obj-trnorder-create
-      responses:
-        '200':
-          schema:
-            $ref: '#/definitions/TrnOrder'
-          description: Success in creating a new business object record
-        '400':
-          schema:
-            $ref: '#/definitions/Error400'
-          description: Bad request
-        '401':
-          schema:
-            $ref: '#/definitions/Error401'
-          description: Unauthorized
-        '500':
-          schema:
-            $ref: '#/definitions/Error500'
-          description: Internal server error
-      parameters:
-      - in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        type: string
-        required: true
-      - schema:
-          $ref: '#/definitions/TrnOrder'
-        in: body
-        name: body
-      tags:
-      - TrnOrder
-      consumes:
-      - application/json
-    get:
-      summary: Get a TrnOrder business object record
-      security:
-      - bearerAuth: []
-      produces:
-      - application/json
-      operationId: obj-trnorder-get
-      responses:
-        '200':
-          schema:
-            $ref: '#/definitions/TrnOrder'
-          description: Success in getting a single business object record
-        '401':
-          schema:
-            $ref: '#/definitions/Error401'
-          description: Unauthorized
-        '500':
-          schema:
-            $ref: '#/definitions/Error500'
-          description: Internal server error
-        '404':
-          schema:
-            $ref: '#/definitions/Error404'
-          description: Not found
-      parameters:
-      - in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        type: string
-        required: true
-      - in: query
-        name: _inline_documents
-        description: Inline documents?
-        type: boolean
-        required: false
-      - in: query
-        name: _inline_thumbnails
-        description: Inline documents' thumbnails?
-        type: boolean
-        required: false
-      - in: query
-        name: _inline_objects
-        description: Inline objects?
-        type: boolean
-        required: false
-      tags:
-      - TrnOrder
-    delete:
-      summary: Delete a TrnOrder business object record
-      security:
-      - bearerAuth: []
-      produces:
-      - application/json
-      operationId: obj-trnorder-delete
-      responses:
-        '200':
-          description: Success in deleting a business object record
-        '400':
-          schema:
-            $ref: '#/definitions/Error400'
-          description: Bad request
-        '401':
-          schema:
-            $ref: '#/definitions/Error401'
-          description: Unauthorized
-        '500':
-          schema:
-            $ref: '#/definitions/Error500'
-          description: Internal server error
-        '404':
-          schema:
-            $ref: '#/definitions/Error404'
-          description: Not found
-      parameters:
-      - in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        type: string
-        required: true
-      tags:
-      - TrnOrder
-    put:
-      summary: Update a TrnOrder business object record
-      security:
-      - bearerAuth: []
-      produces:
-      - application/json
-      operationId: obj-trnorder-update
-      responses:
-        '200':
-          schema:
-            $ref: '#/definitions/TrnOrder'
-          description: Success in updating a business object record
-        '400':
-          schema:
-            $ref: '#/definitions/Error400'
-          description: Bad request
-        '401':
-          schema:
-            $ref: '#/definitions/Error401'
-          description: Unauthorized
-        '500':
-          schema:
-            $ref: '#/definitions/Error500'
-          description: Internal server error
-        '404':
-          schema:
-            $ref: '#/definitions/Error404'
-          description: Not found
-      parameters:
-      - in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        type: string
-        required: true
-      - schema:
-          $ref: '#/definitions/TrnOrder'
-        in: body
-        name: body
-      tags:
-      - TrnOrder
-      consumes:
-      - application/json
   /rest/TrnProduct:
     get:
       summary: Search TrnProduct business object records or get contextualized metadata
@@ -524,40 +362,6 @@ paths:
           description: Unauthorized
       tags:
       - session
-  /rest/TrnSupplier/{row_id}/publication:TrnSupPublication:
-    get:
-      summary: Call a custom publication for a TrnSupplier business object record
-        or for all records
-      security:
-      - bearerAuth: []
-      produces:
-      - application/json
-      operationId: obj-trnsupplier-publication-trnsuppublication
-      responses:
-        '200':
-          schema:
-            $ref: '#/definitions/PublicationResult'
-          description: Success in calling the custom publication
-        '401':
-          schema:
-            $ref: '#/definitions/Error401'
-          description: Unauthorized
-        '500':
-          schema:
-            $ref: '#/definitions/Error500'
-          description: Internal server error
-        '404':
-          schema:
-            $ref: '#/definitions/Error404'
-          description: Not found
-      parameters:
-      - in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        type: string
-        required: true
-      tags:
-      - TrnSupplier
   /rest/TrnClient:
     get:
       summary: Search TrnClient business object records or get contextualized metadata
@@ -619,6 +423,11 @@ paths:
       - in: query
         name: trnCliAddress
         description: Search filter for Address
+        type: string
+        required: false
+      - in: query
+        name: trnCliSupplierVirtualId
+        description: Search filter for Supplier Virtual Id
         type: string
         required: false
       tags:
@@ -1072,8 +881,62 @@ paths:
         description: Search filter for Total
         type: integer
         required: false
+      - in: query
+        name: trnOrdShippingType
+        description: Search filter for Shipping type
+        type: string
+        required: false
+        enum:
+        - L
+        - P
+      - in: query
+        name: trnOrdShippingSubType
+        description: Search filter for Shipping Sub Type
+        type: string
+        required: false
+        enum:
+        - R
+        - S
       tags:
       - TrnOrder
+  /rest/TrnProduct/{row_id}/action:IncreaseStock:
+    get:
+      summary: Call a custom action for a TrnProduct business object record or for
+        all records
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproduct-action-increasestock
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/ActionResult'
+          description: Success in calling the custom action
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnProduct
   /:
     get:
       summary: Get user session information
@@ -1097,6 +960,450 @@ paths:
         required: false
       tags:
       - session
+  /rest/TrnProductCheap:
+    get:
+      summary: Search TrnProductCheap business object records or get contextualized
+        metadata
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproductcheap-search
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/ArrayOfTrnProductCheap'
+          description: Success in searching business object records (or in getting
+            contextualized business object metadata, documentation, ...)
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+      parameters:
+      - in: query
+        name: _metadata
+        description: Metadata?
+        type: boolean
+        required: false
+      - in: query
+        name: _count
+        description: Count?
+        type: boolean
+        required: false
+      - in: query
+        name: _doc
+        description: Documentation?
+        type: boolean
+        required: false
+      - in: query
+        name: trnPrdReference
+        description: Search filter for Reference
+        type: string
+        required: false
+      - in: query
+        name: trnPrdPrice
+        description: Search filter for Price
+        type: number
+        required: false
+      - in: query
+        name: trnPrdStock
+        description: Search filter for Stock
+        type: integer
+        required: false
+      - in: query
+        name: trnPrdName
+        description: Search filter for Name
+        type: string
+        required: false
+      - in: query
+        name: trnPrdDescription
+        description: Search filter for Description
+        type: string
+        required: false
+      - in: query
+        name: trnPrdPhoto
+        description: Search filter for Photo
+        type: string
+        required: false
+      - in: query
+        name: trnPrdSupId
+        description: Search filter for Supplier
+        type: string
+        required: false
+      - in: query
+        name: trnPrdSupId__trnSupCode
+        description: Search filter for Supplier Code
+        type: string
+        required: false
+      - in: query
+        name: trnPrdSupId__trnSupName
+        description: Search filter for Supplier Name
+        type: string
+        required: false
+      tags:
+      - TrnProductCheap
+  /rest/TrnOrder/{row_id}:
+    post:
+      summary: Create a new TrnOrder business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnorder-create
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnOrder'
+          description: Success in creating a new business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnOrder'
+        in: body
+        name: body
+      tags:
+      - TrnOrder
+      consumes:
+      - application/json
+    get:
+      summary: Get a TrnOrder business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnorder-get
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnOrder'
+          description: Success in getting a single business object record
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - in: query
+        name: _inline_documents
+        description: Inline documents?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_thumbnails
+        description: Inline documents' thumbnails?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_objects
+        description: Inline objects?
+        type: boolean
+        required: false
+      tags:
+      - TrnOrder
+    delete:
+      summary: Delete a TrnOrder business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnorder-delete
+      responses:
+        '200':
+          description: Success in deleting a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnOrder
+    put:
+      summary: Update a TrnOrder business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnorder-update
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnOrder'
+          description: Success in updating a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnOrder'
+        in: body
+        name: body
+      tags:
+      - TrnOrder
+      consumes:
+      - application/json
+  /rest/TrnSupplier/{row_id}/publication:TrnSupPublication:
+    get:
+      summary: Call a custom publication for a TrnSupplier business object record
+        or for all records
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnsupplier-publication-trnsuppublication
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/PublicationResult'
+          description: Success in calling the custom publication
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnSupplier
+  /rest/TrnProductCheap/{row_id}:
+    post:
+      summary: Create a new TrnProductCheap business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproductcheap-create
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnProductCheap'
+          description: Success in creating a new business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnProductCheap'
+        in: body
+        name: body
+      tags:
+      - TrnProductCheap
+      consumes:
+      - application/json
+    get:
+      summary: Get a TrnProductCheap business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproductcheap-get
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnProductCheap'
+          description: Success in getting a single business object record
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - in: query
+        name: _inline_documents
+        description: Inline documents?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_thumbnails
+        description: Inline documents' thumbnails?
+        type: boolean
+        required: false
+      - in: query
+        name: _inline_objects
+        description: Inline objects?
+        type: boolean
+        required: false
+      tags:
+      - TrnProductCheap
+    delete:
+      summary: Delete a TrnProductCheap business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproductcheap-delete
+      responses:
+        '200':
+          description: Success in deleting a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      tags:
+      - TrnProductCheap
+    put:
+      summary: Update a TrnProductCheap business object record
+      security:
+      - bearerAuth: []
+      produces:
+      - application/json
+      operationId: obj-trnproductcheap-update
+      responses:
+        '200':
+          schema:
+            $ref: '#/definitions/TrnProductCheap'
+          description: Success in updating a business object record
+        '400':
+          schema:
+            $ref: '#/definitions/Error400'
+          description: Bad request
+        '401':
+          schema:
+            $ref: '#/definitions/Error401'
+          description: Unauthorized
+        '500':
+          schema:
+            $ref: '#/definitions/Error500'
+          description: Internal server error
+        '404':
+          schema:
+            $ref: '#/definitions/Error404'
+          description: Not found
+      parameters:
+      - in: path
+        name: row_id
+        description: Row ID (or empty or _ for all row IDs)
+        type: string
+        required: true
+      - schema:
+          $ref: '#/definitions/TrnProductCheap'
+        in: body
+        name: body
+      tags:
+      - TrnProductCheap
+      consumes:
+      - application/json
 securityDefinitions:
   basicAuth:
     type: basic
@@ -1166,6 +1473,10 @@ definitions:
         description: Telephone
         type: string
         maxLength: 100
+      trnCliSupplierVirtualId:
+        description: Supplier Virtual Id
+        type: string
+        maxLength: 11
       trnCliEmail:
         description: Email
         type: string
@@ -1317,6 +1628,13 @@ definitions:
         description: Quantity
         type: string
         maxLength: 100
+      trnOrdShippingSubType:
+        description: Shipping Sub Type
+        type: string
+        maxLength: 100
+        enum:
+        - R
+        - S
       trnOrdCliId__trnCliLastName:
         description: Client Last Name
         type: string
@@ -1329,10 +1647,63 @@ definitions:
         description: Product Supplier
         type: string
         maxLength: 11
+      trnOrdShippingType:
+        description: Shipping type
+        type: string
+        maxLength: 100
+        enum:
+        - L
+        - P
       row_id:
         description: Unique technical row ID
         type: string
         maxLength: 11
+  TrnProductCheap:
+    description: Product cheap
+    type: object
+    properties:
+      trnPrdPrice:
+        description: Price
+        type: number
+      trnPrdSupId:
+        description: Supplier
+        type: string
+        maxLength: 11
+      trnPrdSupId__trnSupCode:
+        description: Supplier Code
+        type: string
+        maxLength: 100
+      trnPrdStock:
+        description: Stock
+        type: integer
+      trnPrdDescription:
+        description: Description
+        type: string
+        maxLength: 100
+      row_id:
+        description: Unique technical row ID
+        type: string
+        maxLength: 11
+      trnPrdReference:
+        description: Reference
+        type: string
+        maxLength: 100
+      trnPrdName:
+        description: Name
+        type: string
+        maxLength: 100
+      trnPrdPhoto:
+        description: Photo
+        type: object
+      trnPrdSupId__trnSupName:
+        description: Supplier Name
+        type: string
+        maxLength: 100
+  ArrayOfTrnProductCheap:
+    description: List of Cheap products
+    type: array
+    items:
+      $ref: '#/definitions/TrnProductCheap'
   ActionResult:
     description: Action result
     type: object
@@ -1423,5 +1794,7 @@ tags:
   description: Order
 - name: TrnProduct
   description: Product
+- name: TrnProductCheap
+  description: Product cheap
 - name: TrnSupplier
   description: Supplier
