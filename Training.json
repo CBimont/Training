@@ -4,7 +4,7 @@
  "item": {
   "mdl_name": "Training",
   "mdl_prefix": "trn",
-  "mdl_version": "4.2",
+  "mdl_version": "4.3",
   "mdl_type": "A",
   "mdl_icon": null,
   "mdl_url": "{\n    \"type\": \"git\",\n    \"origin\": {\"uri\": \"https://github.com/CBimont/Training.git\"},\n    \"branch\": \"test\"\n}",
@@ -7172,7 +7172,7 @@
        "item": {"obo_name": "TrnSupplier"}
       },
       "tsl_lang": "ENU",
-      "tsl_value": "Supplier",
+      "tsl_value": "Supplier rename",
       "tsl_plural_value": "Suppliers",
       "tsl_help": null,
       "row_module_id__mdl_name": "Training"
@@ -7190,7 +7190,7 @@
        "item": {"obo_name": "TrnSupplier"}
       },
       "tsl_lang": "FRA",
-      "tsl_value": "Fournisseur",
+      "tsl_value": "Supplier rename",
       "tsl_plural_value": "Fournisseurs",
       "tsl_help": null,
       "row_module_id__mdl_name": "Training"
