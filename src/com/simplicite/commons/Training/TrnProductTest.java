@@ -1,4 +1,4 @@
-package com.simplicite.tests.Training;
+package com.simplicite.commons.Training;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.fail;

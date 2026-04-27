@@ -10,7 +10,7 @@ import org.apache.poi.ss.usermodel.Sheet;
 /** Business object TrnSupplier */
 public class TrnSupplier extends ObjectDB {
     private static final long serialVersionUID = 1L;
-
+	
     public byte[] printExcel(PrintTemplate pt) {
         // SQL query : List of products linked to the Supplier
         String sqlQuery =

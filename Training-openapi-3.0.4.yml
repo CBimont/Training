@@ -2,7 +2,7 @@
 # / __(_)_ __  _ __| (_)__(_) |_ /_/
 # \__ \ | '  \| '_ \ | / _| |  _/ -_)
 # |___/_|_|_|_| .__/_|_\__|_|\__\___|
-#             |_| Module: Training 0.1
+#             |_| Module: Training 4.2
 components:
   schemas:
     Error404:
@@ -1444,53 +1444,6 @@ paths:
         required: false
       tags:
       - TrnOrder
-  /rest/TrnProduct/{row_id}/action:IncreaseStock:
-    get:
-      summary: Call a custom action for a TrnProduct business object record or for
-        all records
-      security:
-      - bearerAuth: []
-      operationId: obj-trnproduct-action-increasestock
-      responses:
-        '200':
-          description: Success in calling the custom action
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ActionResult'
-        '400':
-          description: Bad request
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error400'
-        '401':
-          description: Unauthorized
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error401'
-        '500':
-          description: Internal server error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error500'
-        '404':
-          description: Not found
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error404'
-      parameters:
-      - schema:
-          type: string
-        in: path
-        name: row_id
-        description: Row ID (or empty or _ for all row IDs)
-        required: true
-      tags:
-      - TrnProduct
   /:
     get:
       summary: Get user session information
@@ -2060,7 +2013,7 @@ info:
     email: contact@simplicitesoftware.com
   description: API for module Training
   title: Training
-  version: '0.1'
+  version: '4.2'
 tags:
 - name: TrnClient
   description: Client
